@@ -1,0 +1,52 @@
+@use './variables.scss';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  color: var(--color-text);
+  background:
+    linear-gradient(180deg, rgba(239, 245, 229, 0.6) 0%, rgba(241, 236, 225, 0.6) 100%),
+    url('../assets/forest-bg.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  min-height: 100vh;
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0 0 12px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+input,
+select,
+button,
+textarea {
+  font-family: inherit;
+}
+
+.sectionTitle {
+  font-size: 24px;
+  margin-bottom: 18px;
+}

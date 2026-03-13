@@ -1,0 +1,47 @@
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 70vh;
+}
+
+.card {
+  width: min(420px, 100%);
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  color: #5b5b5b;
+}
+
+.link {
+  font-size: 13px;
+  color: #5b5b5b;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #2f2f2f;
+}
+.form input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #d9e2c5;
+
+  font-size: 15px;
+  color: #2f2f2f;   /* текст который вводим */
+
+  background: #ffffff;
+}
+
+.form input::placeholder {
+  color: #9a9a9a;  /* текст подсказки */
+}

@@ -1,0 +1,39 @@
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 70vh;
+}
+
+.card {
+  width: min(460px, 100%);
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.link {
+  font-size: 13px;
+  color: #5b5b5b;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #2f2f2f;
+}
+.form input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #d9e2c5;
+
+  font-size: 15px;
+  color: #2f2f2f;
+
+  background: #ffffff;
+}
+
+.form input::placeholder {
+  color: #9a9a9a;
+}
